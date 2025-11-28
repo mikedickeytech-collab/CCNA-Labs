@@ -1,4 +1,2 @@
 # CCNA-Labs
 
-test
-
